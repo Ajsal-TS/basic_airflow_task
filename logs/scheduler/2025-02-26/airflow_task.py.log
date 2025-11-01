@@ -1,0 +1,878 @@
+[2025-02-26T11:38:54.349+0000] {processor.py:186} INFO - Started process (PID=44868) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:38:54.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:38:54.352+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:38:54.351+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:38:54.358+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:38:54.356+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 5
+    scheule_interval = '@daily',)  
+SyntaxError: invalid syntax
+[2025-02-26T11:38:54.359+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:38:54.380+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.040 seconds
+[2025-02-26T11:39:06.558+0000] {processor.py:186} INFO - Started process (PID=44902) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:06.559+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:39:06.561+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:39:06.560+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:06.564+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:39:06.563+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 7
+    )  
+SyntaxError: invalid syntax
+[2025-02-26T11:39:06.565+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:06.582+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.030 seconds
+[2025-02-26T11:39:36.901+0000] {processor.py:186} INFO - Started process (PID=44939) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:36.902+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:39:36.904+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:39:36.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:36.910+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:39:36.909+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 7
+    )  
+SyntaxError: invalid syntax
+[2025-02-26T11:39:36.911+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:39:36.930+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.035 seconds
+[2025-02-26T11:40:07.269+0000] {processor.py:186} INFO - Started process (PID=44947) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:07.271+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:40:07.273+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:40:07.272+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:07.280+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:40:07.278+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 7
+    )  
+SyntaxError: invalid syntax
+[2025-02-26T11:40:07.280+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:07.300+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.036 seconds
+[2025-02-26T11:40:34.562+0000] {processor.py:186} INFO - Started process (PID=44954) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:34.563+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:40:34.565+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:40:34.564+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:34.571+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:40:34.569+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 8
+    start_date = datetime(2025,2,27,4))  
+SyntaxError: invalid syntax
+[2025-02-26T11:40:34.571+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:40:34.589+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.032 seconds
+[2025-02-26T11:41:01.913+0000] {processor.py:186} INFO - Started process (PID=44962) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:01.914+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:41:01.916+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:01.916+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:01.922+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:01.920+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 8
+    scheule_interval = '@daily')  
+SyntaxError: invalid syntax
+[2025-02-26T11:41:01.922+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:01.944+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.036 seconds
+[2025-02-26T11:41:27.239+0000] {processor.py:186} INFO - Started process (PID=44970) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:27.240+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:41:27.243+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:27.243+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:27.248+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:27.247+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 11
+    
+    ^
+IndentationError: expected an indented block after function definition on line 9
+[2025-02-26T11:41:27.249+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:27.265+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.033 seconds
+[2025-02-26T11:41:43.464+0000] {processor.py:186} INFO - Started process (PID=44972) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:43.466+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:41:43.468+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:43.467+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:43.474+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:43.473+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 11
+    task1 = 
+    ^^^^^
+SyntaxError: invalid syntax
+[2025-02-26T11:41:43.475+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:43.494+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.035 seconds
+[2025-02-26T11:41:53.577+0000] {processor.py:186} INFO - Started process (PID=44979) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:53.578+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:41:53.579+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:53.579+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:53.583+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:41:53.582+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 11
+    task1 = 
+    ^^^^^
+SyntaxError: invalid syntax
+[2025-02-26T11:41:53.584+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:41:53.602+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.029 seconds
+[2025-02-26T11:42:02.719+0000] {processor.py:186} INFO - Started process (PID=44993) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:02.725+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:42:02.726+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:02.726+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:02.733+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:02.732+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 11
+    
+    ^
+IndentationError: unexpected unindent
+[2025-02-26T11:42:02.737+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:02.775+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.067 seconds
+[2025-02-26T11:42:15.907+0000] {processor.py:186} INFO - Started process (PID=45043) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:15.908+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:42:15.910+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:15.909+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:15.915+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:15.914+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 12
+    
+    ^
+IndentationError: expected an indented block after function definition on line 11
+[2025-02-26T11:42:15.915+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:15.938+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.039 seconds
+[2025-02-26T11:42:42.226+0000] {processor.py:186} INFO - Started process (PID=45051) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:42.227+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:42:42.230+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:42.229+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:42.238+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:42:42.236+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 17
+    def final_task
+                  ^
+SyntaxError: expected '('
+[2025-02-26T11:42:42.239+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:42:42.263+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.042 seconds
+[2025-02-26T11:43:12.640+0000] {processor.py:186} INFO - Started process (PID=45059) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:12.641+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:43:12.644+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:43:12.643+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:12.650+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:43:12.649+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 13
+    @task=()
+     ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+[2025-02-26T11:43:12.651+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:12.672+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.040 seconds
+[2025-02-26T11:43:42.988+0000] {processor.py:186} INFO - Started process (PID=45067) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:42.989+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:43:42.990+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:43:42.990+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:42.994+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:43:42.993+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 13
+    @task=()
+     ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+[2025-02-26T11:43:42.994+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:43:43.009+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.026 seconds
+[2025-02-26T11:44:13.349+0000] {processor.py:186} INFO - Started process (PID=45075) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:13.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:44:13.351+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:44:13.351+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:13.355+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:44:13.354+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1133, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1063, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 13
+    @task=()
+     ^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+[2025-02-26T11:44:13.356+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:13.372+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.028 seconds
+[2025-02-26T11:44:33.579+0000] {processor.py:186} INFO - Started process (PID=45082) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:33.580+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:44:33.581+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:44:33.581+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:33.591+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:44:33.589+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 1, in <module>
+    from airflow import task,dag
+ImportError: cannot import name 'dag' from 'airflow' (/home/airflow/.local/lib/python3.12/site-packages/airflow/__init__.py)
+[2025-02-26T11:44:33.592+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:44:33.608+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.036 seconds
+[2025-02-26T11:45:03.857+0000] {processor.py:186} INFO - Started process (PID=45107) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:03.858+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:45:03.860+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:03.860+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:03.864+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:03.863+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 1, in <module>
+    from airflow import task,dag
+ImportError: cannot import name 'dag' from 'airflow' (/home/airflow/.local/lib/python3.12/site-packages/airflow/__init__.py)
+[2025-02-26T11:45:03.865+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:03.884+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.034 seconds
+[2025-02-26T11:45:34.167+0000] {processor.py:186} INFO - Started process (PID=45159) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:34.168+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:45:34.170+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:34.169+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:34.174+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:34.172+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 1, in <module>
+    from airflow import task,dag
+ImportError: cannot import name 'dag' from 'airflow' (/home/airflow/.local/lib/python3.12/site-packages/airflow/__init__.py)
+[2025-02-26T11:45:34.174+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:34.188+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.025 seconds
+[2025-02-26T11:45:38.237+0000] {processor.py:186} INFO - Started process (PID=45160) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:38.238+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:45:38.239+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:38.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:38.245+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:45:38.243+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 4, in <module>
+    deault_args = {"owner":admin,"retries":5,"retry_delay":timedelta(minute=10)}
+                           ^^^^^
+NameError: name 'admin' is not defined
+[2025-02-26T11:45:38.246+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:45:38.263+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.030 seconds
+[2025-02-26T11:46:08.564+0000] {processor.py:186} INFO - Started process (PID=45168) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:08.565+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:46:08.570+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:46:08.567+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:08.582+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:46:08.575+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 4, in <module>
+    default_args = {"owner":"admin","retries":5,"retry_delay":timedelta(minute=10)}
+                                                              ^^^^^^^^^
+NameError: name 'timedelta' is not defined
+[2025-02-26T11:46:08.585+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:08.604+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.046 seconds
+[2025-02-26T11:46:32.002+0000] {processor.py:186} INFO - Started process (PID=45176) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:32.004+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:46:32.006+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:46:32.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:32.013+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:46:32.011+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 4, in <module>
+    default_args = {"owner":"admin","retries":5,"retry_delay":timedelta(minute=10)}
+                                                              ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'minute' is an invalid keyword argument for __new__()
+[2025-02-26T11:46:32.014+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:46:32.033+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.039 seconds
+[2025-02-26T11:47:02.360+0000] {processor.py:186} INFO - Started process (PID=45184) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:02.361+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:47:02.362+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:02.362+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:02.365+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:02.364+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 4, in <module>
+    default_args = {"owner":"admin","retries":5,"retry_delay":timedelta(minute=10)}
+                                                              ^^^^^^^^^^^^^^^^^^^^
+TypeError: 'minute' is an invalid keyword argument for __new__()
+[2025-02-26T11:47:02.366+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:02.394+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.040 seconds
+[2025-02-26T11:47:14.553+0000] {processor.py:186} INFO - Started process (PID=45186) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:14.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:47:14.555+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:14.554+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:14.559+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:14.558+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_task.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_task.py", line 5, in <module>
+    @dag(dag_id = "decorator_methord",
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dag() got an unexpected keyword argument 'scheule_interval'
+[2025-02-26T11:47:14.560+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:14.579+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.030 seconds
+[2025-02-26T11:47:31.716+0000] {processor.py:186} INFO - Started process (PID=45193) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:31.717+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:47:31.718+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:31.718+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:31.733+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:47:31.960+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:31.958+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:decorator_methord
+[2025-02-26T11:47:31.976+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:31.976+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:decorator_methord
+[2025-02-26T11:47:31.987+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:31.987+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:decorator_methord
+[2025-02-26T11:47:31.995+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:31.995+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:decorator_methord
+[2025-02-26T11:47:32.004+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.003+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:decorator_methord
+[2025-02-26T11:47:32.010+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.010+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:decorator_methord
+[2025-02-26T11:47:32.017+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.017+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:decorator_methord
+[2025-02-26T11:47:32.018+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.017+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:47:32.030+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.030+0000] {dag.py:3262} INFO - Creating ORM DAG for decorator_methord
+[2025-02-26T11:47:32.042+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:47:32.042+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:47:32.058+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.351 seconds
+[2025-02-26T11:48:02.117+0000] {processor.py:186} INFO - Started process (PID=45203) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:02.118+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:48:02.120+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:02.120+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:02.131+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:02.156+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:02.155+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:48:02.181+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:02.181+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:48:02.202+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.092 seconds
+[2025-02-26T11:48:32.414+0000] {processor.py:186} INFO - Started process (PID=45270) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:32.414+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:48:32.416+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:32.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:32.425+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:48:32.453+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:32.453+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:48:32.472+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:48:32.472+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:48:32.487+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.078 seconds
+[2025-02-26T11:49:02.833+0000] {processor.py:186} INFO - Started process (PID=45278) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:02.834+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:49:02.836+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:02.836+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:02.846+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:02.873+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:02.873+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:49:02.891+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:02.891+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:49:02.905+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.079 seconds
+[2025-02-26T11:49:33.252+0000] {processor.py:186} INFO - Started process (PID=45286) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:33.254+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:49:33.256+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:33.255+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:33.265+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:49:33.290+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:33.290+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:49:33.311+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:49:33.311+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:49:33.327+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.084 seconds
+[2025-02-26T11:50:03.673+0000] {processor.py:186} INFO - Started process (PID=45294) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:03.674+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:50:03.675+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:03.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:03.686+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:03.716+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:03.715+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:50:03.742+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:03.742+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:50:03.763+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.095 seconds
+[2025-02-26T11:50:34.081+0000] {processor.py:186} INFO - Started process (PID=45302) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:34.082+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:50:34.083+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:34.083+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:34.099+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:50:34.126+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:34.126+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:50:34.148+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:50:34.147+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:50:34.164+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.088 seconds
+[2025-02-26T11:51:04.444+0000] {processor.py:186} INFO - Started process (PID=45327) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:04.446+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:51:04.447+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:04.447+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:04.457+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:04.480+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:04.480+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:51:04.500+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:04.500+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:51:04.519+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.081 seconds
+[2025-02-26T11:51:34.820+0000] {processor.py:186} INFO - Started process (PID=45379) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:34.821+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:51:34.823+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:34.822+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:34.836+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:51:34.854+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:34.854+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:51:34.870+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:51:34.870+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:51:34.888+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.075 seconds
+[2025-02-26T11:52:05.230+0000] {processor.py:186} INFO - Started process (PID=45387) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:05.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:52:05.233+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:05.232+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:05.246+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:05.267+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:05.267+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:52:05.286+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:05.285+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:52:05.302+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.077 seconds
+[2025-02-26T11:52:35.572+0000] {processor.py:186} INFO - Started process (PID=45395) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:35.572+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:52:35.574+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:35.574+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:35.583+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:52:35.603+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:35.603+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:52:35.626+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:52:35.626+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:52:35.647+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.081 seconds
+[2025-02-26T11:53:05.989+0000] {processor.py:186} INFO - Started process (PID=45403) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:05.990+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:53:05.991+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:05.991+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:06.003+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:06.024+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:06.024+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:53:06.043+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:06.043+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:53:06.060+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.075 seconds
+[2025-02-26T11:53:15.060+0000] {processor.py:186} INFO - Started process (PID=33) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:15.061+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:53:15.064+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:15.063+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:15.075+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:15.099+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:15.098+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:53:15.119+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:15.119+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:53:15.135+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.079 seconds
+[2025-02-26T11:53:45.477+0000] {processor.py:186} INFO - Started process (PID=41) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:45.478+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:53:45.481+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:45.481+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:45.492+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:53:45.515+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:45.515+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:53:45.535+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:53:45.534+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:53:45.551+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.081 seconds
+[2025-02-26T11:54:08.824+0000] {processor.py:186} INFO - Started process (PID=90) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:08.825+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:54:08.828+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:08.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:08.840+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:08.864+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:08.864+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:54:08.890+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:08.890+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:54:08.907+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.089 seconds
+[2025-02-26T11:54:39.168+0000] {processor.py:186} INFO - Started process (PID=173) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:39.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:54:39.173+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:39.173+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:39.186+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:39.209+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:39.208+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:54:39.231+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:39.231+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:54:39.248+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.087 seconds
+[2025-02-26T11:54:54.401+0000] {processor.py:186} INFO - Started process (PID=180) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:54.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:54:54.406+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:54.406+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:54.419+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:54:54.441+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:54.441+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:54:54.464+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:54:54.463+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:54:54.482+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.087 seconds
+[2025-02-26T11:55:24.760+0000] {processor.py:186} INFO - Started process (PID=188) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:24.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:55:24.765+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:24.764+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:24.779+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:24.804+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:24.804+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:55:24.824+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:24.824+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:55:24.837+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.085 seconds
+[2025-02-26T11:55:55.141+0000] {processor.py:186} INFO - Started process (PID=196) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:55.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:55:55.145+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:55.145+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:55.155+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:55:55.177+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:55.176+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:55:55.197+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:55:55.196+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:55:55.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.075 seconds
+[2025-02-26T11:56:25.527+0000] {processor.py:186} INFO - Started process (PID=204) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:25.528+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:56:25.531+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:25.531+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:25.543+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:25.579+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:25.579+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:56:25.608+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:25.608+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:56:25.629+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.108 seconds
+[2025-02-26T11:56:40.766+0000] {processor.py:186} INFO - Started process (PID=211) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:40.767+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:56:40.772+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:40.771+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:40.787+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:56:40.805+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:40.805+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:56:40.822+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:56:40.821+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:56:40.840+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.081 seconds
+[2025-02-26T11:57:11.084+0000] {processor.py:186} INFO - Started process (PID=280) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:11.085+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:57:11.088+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:11.088+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:11.107+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:11.141+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:11.141+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:57:11.171+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:11.171+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:57:11.191+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.115 seconds
+[2025-02-26T11:57:41.546+0000] {processor.py:186} INFO - Started process (PID=288) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:41.547+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:57:41.550+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:41.549+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:41.560+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:57:41.578+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:41.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:57:41.594+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:57:41.593+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:57:41.608+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.067 seconds
+[2025-02-26T11:58:11.970+0000] {processor.py:186} INFO - Started process (PID=296) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:11.971+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:58:11.974+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:11.974+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:11.988+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:12.011+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:12.011+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:58:12.037+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:12.037+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:58:12.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.087 seconds
+[2025-02-26T11:58:42.413+0000] {processor.py:186} INFO - Started process (PID=304) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:42.414+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:58:42.416+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:42.416+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:42.426+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:58:42.447+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:42.447+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:58:42.468+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:58:42.467+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:58:42.485+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.075 seconds
+[2025-02-26T11:59:12.829+0000] {processor.py:186} INFO - Started process (PID=311) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:12.830+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:59:12.832+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:12.832+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:12.843+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:12.869+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:12.869+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:59:12.891+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:12.891+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:59:12.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.093 seconds
+[2025-02-26T11:59:43.285+0000] {processor.py:186} INFO - Started process (PID=319) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:43.287+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T11:59:43.291+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:43.290+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:43.305+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T11:59:43.329+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:43.328+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T11:59:43.345+0000] {logging_mixin.py:190} INFO - [2025-02-26T11:59:43.345+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T11:59:43.363+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.086 seconds
+[2025-02-26T12:00:13.664+0000] {processor.py:186} INFO - Started process (PID=388) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:13.665+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:00:13.669+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:13.668+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:13.683+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:13.714+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:13.714+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:00:13.742+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:13.741+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:00:13.764+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.104 seconds
+[2025-02-26T12:00:44.095+0000] {processor.py:186} INFO - Started process (PID=396) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:44.097+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:00:44.100+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:44.100+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:44.111+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:00:44.131+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:44.131+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:00:44.149+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:00:44.149+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:00:44.165+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.073 seconds
+[2025-02-26T12:01:14.469+0000] {processor.py:186} INFO - Started process (PID=404) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:14.470+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:01:14.472+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:14.472+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:14.484+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:14.510+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:14.510+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:01:14.529+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:14.529+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:01:14.544+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.082 seconds
+[2025-02-26T12:01:44.823+0000] {processor.py:186} INFO - Started process (PID=412) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:44.825+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:01:44.828+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:44.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:44.842+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:01:44.862+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:44.862+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:01:44.889+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:01:44.889+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:01:44.904+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.088 seconds
+[2025-02-26T12:02:15.238+0000] {processor.py:186} INFO - Started process (PID=420) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:15.239+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:02:15.242+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:15.241+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:15.257+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:15.283+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:15.283+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:02:15.307+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:15.306+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:02:15.332+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.098 seconds
+[2025-02-26T12:02:45.688+0000] {processor.py:186} INFO - Started process (PID=428) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:45.689+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:02:45.691+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:45.691+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:45.700+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:02:45.722+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:45.722+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:02:45.740+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:02:45.740+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:02:45.754+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.071 seconds
+[2025-02-26T12:03:16.057+0000] {processor.py:186} INFO - Started process (PID=497) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:16.057+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:03:16.059+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:16.059+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:16.069+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:16.090+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:16.090+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:03:16.110+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:16.109+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:03:16.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.072 seconds
+[2025-02-26T12:03:46.451+0000] {processor.py:186} INFO - Started process (PID=505) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:46.452+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:03:46.456+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:46.455+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:46.466+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:03:46.489+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:46.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:03:46.508+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:03:46.507+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:03:46.523+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.076 seconds
+[2025-02-26T12:04:16.838+0000] {processor.py:186} INFO - Started process (PID=513) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:16.838+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:04:16.841+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:16.841+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:16.850+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:16.870+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:16.870+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:04:16.890+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:16.890+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:04:16.905+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.072 seconds
+[2025-02-26T12:04:47.146+0000] {processor.py:186} INFO - Started process (PID=521) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:47.147+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:04:47.151+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:47.151+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:47.163+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:04:47.183+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:47.183+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:04:47.202+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:04:47.202+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:04:47.218+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.076 seconds
+[2025-02-26T12:05:17.499+0000] {processor.py:186} INFO - Started process (PID=529) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:17.499+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:05:17.504+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:17.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:17.517+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:17.545+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:17.545+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:05:17.571+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:17.571+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:05:17.596+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.102 seconds
+[2025-02-26T12:05:47.768+0000] {processor.py:186} INFO - Started process (PID=537) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:47.769+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:05:47.771+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:47.771+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:47.780+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:05:47.799+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:47.799+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:05:47.817+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:05:47.817+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:05:47.833+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.070 seconds
+[2025-02-26T12:06:18.112+0000] {processor.py:186} INFO - Started process (PID=606) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:18.114+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:06:18.116+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:18.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:18.129+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:18.152+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:18.152+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:06:18.171+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:18.171+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:06:18.190+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.086 seconds
+[2025-02-26T12:06:48.565+0000] {processor.py:186} INFO - Started process (PID=614) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:48.567+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:06:48.569+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:48.568+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:48.579+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:06:48.599+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:48.598+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:06:48.616+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:06:48.616+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:06:48.633+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.075 seconds
+[2025-02-26T12:07:18.958+0000] {processor.py:186} INFO - Started process (PID=622) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:18.959+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:07:18.962+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:18.962+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:18.973+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:18.996+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:18.995+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:07:19.016+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:19.015+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:07:19.037+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.086 seconds
+[2025-02-26T12:07:49.320+0000] {processor.py:186} INFO - Started process (PID=630) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:49.321+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:07:49.323+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:49.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:49.332+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:07:49.355+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:49.355+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:07:49.373+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:07:49.373+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:07:49.393+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.078 seconds
+[2025-02-26T12:08:19.746+0000] {processor.py:186} INFO - Started process (PID=638) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:19.747+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:08:19.750+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:19.750+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:19.763+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:19.784+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:19.784+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:08:19.801+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:19.801+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:08:19.816+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.076 seconds
+[2025-02-26T12:08:50.122+0000] {processor.py:186} INFO - Started process (PID=645) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:50.123+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:08:50.125+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:50.125+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:50.139+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:08:50.162+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:50.162+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:08:50.194+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:08:50.193+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:08:50.212+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.097 seconds
+[2025-02-26T12:09:20.379+0000] {processor.py:186} INFO - Started process (PID=714) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:20.380+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:09:20.382+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:20.382+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:20.392+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:20.423+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:20.422+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:09:20.456+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:20.456+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:09:20.473+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.100 seconds
+[2025-02-26T12:09:50.822+0000] {processor.py:186} INFO - Started process (PID=722) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:50.824+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:09:50.828+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:50.827+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:50.842+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:09:50.865+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:50.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:09:50.883+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:09:50.882+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:09:50.896+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.082 seconds
+[2025-02-26T12:10:21.231+0000] {processor.py:186} INFO - Started process (PID=730) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:21.233+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:10:21.236+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:21.236+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:21.247+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:21.268+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:21.268+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:10:21.291+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:21.291+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:10:21.313+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.087 seconds
+[2025-02-26T12:10:51.636+0000] {processor.py:186} INFO - Started process (PID=738) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:51.637+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:10:51.641+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:51.640+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:51.655+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:10:51.676+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:51.675+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:10:51.693+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:10:51.693+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:10:51.707+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.077 seconds
+[2025-02-26T12:11:36.372+0000] {processor.py:186} INFO - Started process (PID=34) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:11:36.374+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:11:36.377+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:11:36.377+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:11:36.406+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:11:36.453+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:11:36.453+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:11:36.482+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:11:36.481+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:11:36.502+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.139 seconds
+[2025-02-26T12:12:03.010+0000] {processor.py:186} INFO - Started process (PID=32) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:03.011+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:12:03.014+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:03.013+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:03.028+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:03.052+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:03.051+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:12:03.081+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:03.080+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:12:03.098+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.095 seconds
+[2025-02-26T12:12:33.426+0000] {processor.py:186} INFO - Started process (PID=101) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:33.427+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:12:33.430+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:33.430+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:33.443+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:12:33.469+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:33.468+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:12:33.489+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:12:33.489+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:12:33.504+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.086 seconds
+[2025-02-26T12:13:03.776+0000] {processor.py:186} INFO - Started process (PID=109) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:03.778+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:13:03.783+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:03.782+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:03.799+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:03.823+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:03.823+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:13:03.842+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:03.842+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:13:03.860+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.089 seconds
+[2025-02-26T12:13:34.219+0000] {processor.py:186} INFO - Started process (PID=117) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:34.221+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:13:34.225+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:34.224+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:34.240+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:13:34.270+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:34.270+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:13:34.296+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:13:34.296+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:13:34.317+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.107 seconds
+[2025-02-26T12:14:04.594+0000] {processor.py:186} INFO - Started process (PID=124) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:04.595+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:14:04.597+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:04.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:04.612+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:04.634+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:04.633+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:14:04.658+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:04.658+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:14:04.678+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.092 seconds
+[2025-02-26T12:14:34.969+0000] {processor.py:186} INFO - Started process (PID=132) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:34.971+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:14:34.975+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:34.975+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:34.986+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:14:35.008+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:35.008+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:14:35.029+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:14:35.028+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:14:35.046+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.083 seconds
+[2025-02-26T12:15:05.222+0000] {processor.py:186} INFO - Started process (PID=171) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:05.223+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:15:05.226+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:05.226+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:05.237+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:05.271+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:05.270+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:15:05.297+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:05.296+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:15:05.315+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.099 seconds
+[2025-02-26T12:15:35.688+0000] {processor.py:186} INFO - Started process (PID=209) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:35.689+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:15:35.692+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:35.692+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:35.707+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:15:35.736+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:35.736+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:15:35.764+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:15:35.764+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:15:35.784+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.104 seconds
+[2025-02-26T12:16:06.140+0000] {processor.py:186} INFO - Started process (PID=217) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:06.142+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:16:06.144+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:06.144+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:06.156+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:06.184+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:06.184+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:16:06.204+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:06.204+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:16:06.217+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.084 seconds
+[2025-02-26T12:16:36.403+0000] {processor.py:186} INFO - Started process (PID=225) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:36.404+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:16:36.408+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:36.407+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:36.425+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:16:36.459+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:36.459+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:16:36.488+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:16:36.487+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:16:36.515+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.120 seconds
+[2025-02-26T12:17:06.863+0000] {processor.py:186} INFO - Started process (PID=233) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:06.864+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:17:06.867+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:06.867+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:06.882+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:06.903+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:06.903+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:17:06.930+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:06.930+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:17:06.946+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.090 seconds
+[2025-02-26T12:17:37.293+0000] {processor.py:186} INFO - Started process (PID=241) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:37.295+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:17:37.298+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:37.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:37.308+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:17:37.334+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:37.333+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:17:37.361+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:17:37.360+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:17:37.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.089 seconds
+[2025-02-26T12:18:07.618+0000] {processor.py:186} INFO - Started process (PID=293) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:07.619+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:18:07.622+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:07.622+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:07.633+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:07.666+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:07.666+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:18:07.699+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:07.698+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:18:07.720+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.110 seconds
+[2025-02-26T12:18:37.950+0000] {processor.py:186} INFO - Started process (PID=318) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:37.951+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:18:37.954+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:37.953+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:37.964+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:18:37.985+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:37.985+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:18:38.004+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:18:38.004+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:18:38.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.078 seconds
+[2025-02-26T12:19:08.318+0000] {processor.py:186} INFO - Started process (PID=326) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:08.319+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:19:08.322+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:08.322+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:08.337+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:08.367+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:08.367+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:19:08.398+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:08.398+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:19:08.416+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.107 seconds
+[2025-02-26T12:19:38.723+0000] {processor.py:186} INFO - Started process (PID=334) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:38.724+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:19:38.728+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:38.728+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:38.738+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:19:38.758+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:38.758+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:19:38.776+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:19:38.776+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:19:38.792+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.076 seconds
+[2025-02-26T12:20:09.132+0000] {processor.py:186} INFO - Started process (PID=342) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:09.133+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:20:09.136+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:09.136+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:09.151+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:09.170+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:09.170+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:20:09.189+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:09.189+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:20:09.205+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.081 seconds
+[2025-02-26T12:20:39.515+0000] {processor.py:186} INFO - Started process (PID=350) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:39.516+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:20:39.520+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:39.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:39.535+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:20:39.563+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:39.563+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:20:39.591+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:20:39.591+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:20:39.606+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.098 seconds
+[2025-02-26T12:21:09.783+0000] {processor.py:186} INFO - Started process (PID=417) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:09.787+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:21:09.797+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:09.794+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:09.830+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:09.860+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:09.860+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:21:09.883+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:09.883+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:21:09.900+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.136 seconds
+[2025-02-26T12:21:40.262+0000] {processor.py:186} INFO - Started process (PID=427) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:40.263+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:21:40.268+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:40.267+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:40.279+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:21:40.308+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:40.308+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:21:40.336+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:21:40.336+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:21:40.356+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.103 seconds
+[2025-02-26T12:22:10.698+0000] {processor.py:186} INFO - Started process (PID=435) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:10.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:22:10.703+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:10.702+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:10.717+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:10.737+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:10.736+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:22:10.764+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:10.764+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:22:10.785+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.096 seconds
+[2025-02-26T12:22:41.083+0000] {processor.py:186} INFO - Started process (PID=443) to work on /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:41.084+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_task.py for tasks to queue
+[2025-02-26T12:22:41.089+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:41.089+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:41.102+0000] {processor.py:925} INFO - DAG(s) 'decorator_methord' retrieved from /opt/airflow/dags/airflow_task.py
+[2025-02-26T12:22:41.127+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:41.127+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-02-26T12:22:41.148+0000] {logging_mixin.py:190} INFO - [2025-02-26T12:22:41.148+0000] {dag.py:4180} INFO - Setting next_dagrun for decorator_methord to 2025-02-28 00:00:00+00:00, run_after=2025-03-01 00:00:00+00:00
+[2025-02-26T12:22:41.163+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_task.py took 0.085 seconds

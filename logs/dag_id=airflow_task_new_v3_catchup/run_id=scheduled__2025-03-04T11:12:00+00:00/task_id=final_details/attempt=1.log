@@ -1,0 +1,18 @@
+[2025-03-10T06:24:17.379+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-10T06:24:17.401+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.final_details scheduled__2025-03-04T11:12:00+00:00 [queued]>
+[2025-03-10T06:24:17.412+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.final_details scheduled__2025-03-04T11:12:00+00:00 [queued]>
+[2025-03-10T06:24:17.413+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 6
+[2025-03-10T06:24:17.425+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): final_details> on 2025-03-04 11:12:00+00:00
+[2025-03-10T06:24:17.428+0000] {standard_task_runner.py:72} INFO - Started process 46696 to run task
+[2025-03-10T06:24:17.432+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', '***_task_new_v3_catchup', 'final_details', 'scheduled__2025-03-04T11:12:00+00:00', '--job-id', '14417', '--raw', '--subdir', 'DAGS_FOLDER/main.py', '--cfg-path', '/tmp/tmp846xxnfa']
+[2025-03-10T06:24:17.434+0000] {standard_task_runner.py:105} INFO - Job 14417: Subtask final_details
+[2025-03-10T06:24:17.477+0000] {task_command.py:467} INFO - Running <TaskInstance: airflow_task_new_v3_catchup.final_details scheduled__2025-03-04T11:12:00+00:00 [running]> on host 600b7166b769
+[2025-03-10T06:24:17.544+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='admin' AIRFLOW_CTX_DAG_ID='***_task_new_v3_catchup' AIRFLOW_CTX_TASK_ID='final_details' AIRFLOW_CTX_EXECUTION_DATE='2025-03-04T11:12:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-03-04T11:12:00+00:00'
+[2025-03-10T06:24:17.545+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-10T06:24:17.579+0000] {logging_mixin.py:190} INFO - name is ravi and intention is studying of age 50
+[2025-03-10T06:24:17.580+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-10T06:24:17.587+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-10T06:24:17.588+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=***_task_new_v3_catchup, task_id=final_details, run_id=scheduled__2025-03-04T11:12:00+00:00, execution_date=20250304T111200, start_date=20250310T062417, end_date=20250310T062417
+[2025-03-10T06:24:17.651+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-10T06:24:17.675+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-10T06:24:17.677+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

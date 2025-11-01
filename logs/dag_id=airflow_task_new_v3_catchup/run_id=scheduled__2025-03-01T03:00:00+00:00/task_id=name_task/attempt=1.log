@@ -1,0 +1,20 @@
+[2025-03-08T06:49:44.998+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-08T06:49:45.022+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.name_task scheduled__2025-03-01T03:00:00+00:00 [queued]>
+[2025-03-08T06:49:45.036+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.name_task scheduled__2025-03-01T03:00:00+00:00 [queued]>
+[2025-03-08T06:49:45.036+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 6
+[2025-03-08T06:49:45.053+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): name_task> on 2025-03-01 03:00:00+00:00
+[2025-03-08T06:49:45.059+0000] {standard_task_runner.py:72} INFO - Started process 28320 to run task
+[2025-03-08T06:49:45.063+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', '***_task_new_v3_catchup', 'name_task', 'scheduled__2025-03-01T03:00:00+00:00', '--job-id', '7868', '--raw', '--subdir', 'DAGS_FOLDER/main.py', '--cfg-path', '/tmp/tmpu09rixof']
+[2025-03-08T06:49:45.065+0000] {standard_task_runner.py:105} INFO - Job 7868: Subtask name_task
+[2025-03-08T06:49:45.110+0000] {task_command.py:467} INFO - Running <TaskInstance: airflow_task_new_v3_catchup.name_task scheduled__2025-03-01T03:00:00+00:00 [running]> on host 6723d1b76a82
+[2025-03-08T06:49:45.188+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='admin' AIRFLOW_CTX_DAG_ID='***_task_new_v3_catchup' AIRFLOW_CTX_TASK_ID='name_task' AIRFLOW_CTX_EXECUTION_DATE='2025-03-01T03:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-03-01T03:00:00+00:00'
+[2025-03-08T06:49:45.189+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-08T06:49:45.223+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-03-08T06:49:45.231+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-08T06:49:45.232+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=***_task_new_v3_catchup, task_id=name_task, run_id=scheduled__2025-03-01T03:00:00+00:00, execution_date=20250301T030000, start_date=20250308T064945, end_date=20250308T064945
+[2025-03-08T06:49:45.284+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-08T06:49:45.314+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-03-08T06:49:45.317+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2025-03-08T06:49:53.230+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-08T06:49:53.243+0000] {taskinstance.py:2604} INFO - Dependencies not met for <TaskInstance: airflow_task_new_v3_catchup.name_task scheduled__2025-03-01T03:00:00+00:00 [success]>, dependency 'Task Instance State' FAILED: Task is in the 'success' state.
+[2025-03-08T06:49:53.256+0000] {local_task_job_runner.py:166} INFO - Task is not able to be run

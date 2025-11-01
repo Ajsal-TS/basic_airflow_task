@@ -1,0 +1,21 @@
+[2025-03-11T05:12:18.899+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-11T05:12:18.919+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.first_task scheduled__2025-03-08T19:42:00+00:00 [queued]>
+[2025-03-11T05:12:18.932+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airflow_task_new_v3_catchup.first_task scheduled__2025-03-08T19:42:00+00:00 [queued]>
+[2025-03-11T05:12:18.933+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 6
+[2025-03-11T05:12:18.945+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): first_task> on 2025-03-08 19:42:00+00:00
+[2025-03-11T05:12:18.950+0000] {standard_task_runner.py:72} INFO - Started process 21270 to run task
+[2025-03-11T05:12:18.955+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', '***_task_new_v3_catchup', 'first_task', 'scheduled__2025-03-08T19:42:00+00:00', '--job-id', '22806', '--raw', '--subdir', 'DAGS_FOLDER/main.py', '--cfg-path', '/tmp/tmplxqqypb8']
+[2025-03-11T05:12:18.958+0000] {standard_task_runner.py:105} INFO - Job 22806: Subtask first_task
+[2025-03-11T05:12:19.004+0000] {task_command.py:467} INFO - Running <TaskInstance: airflow_task_new_v3_catchup.first_task scheduled__2025-03-08T19:42:00+00:00 [running]> on host 600b7166b769
+[2025-03-11T05:12:19.084+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='admin' AIRFLOW_CTX_DAG_ID='***_task_new_v3_catchup' AIRFLOW_CTX_TASK_ID='first_task' AIRFLOW_CTX_EXECUTION_DATE='2025-03-08T19:42:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-03-08T19:42:00+00:00'
+[2025-03-11T05:12:19.085+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-11T05:12:19.096+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-03-11T05:12:19.097+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'echo this is my first task']
+[2025-03-11T05:12:19.105+0000] {subprocess.py:99} INFO - Output:
+[2025-03-11T05:12:19.107+0000] {subprocess.py:106} INFO - this is my first task
+[2025-03-11T05:12:19.108+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-03-11T05:12:19.131+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-11T05:12:19.132+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=***_task_new_v3_catchup, task_id=first_task, run_id=scheduled__2025-03-08T19:42:00+00:00, execution_date=20250308T194200, start_date=20250311T051218, end_date=20250311T051219
+[2025-03-11T05:12:19.173+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-11T05:12:19.202+0000] {taskinstance.py:3901} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-03-11T05:12:19.204+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

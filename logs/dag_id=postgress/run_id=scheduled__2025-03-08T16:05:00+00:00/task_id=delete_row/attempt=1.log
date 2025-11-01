@@ -1,0 +1,29 @@
+[2025-03-10T04:02:39.516+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-03-10T04:02:39.534+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: postgress.delete_row scheduled__2025-03-08T16:05:00+00:00 [queued]>
+[2025-03-10T04:02:39.543+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: postgress.delete_row scheduled__2025-03-08T16:05:00+00:00 [queued]>
+[2025-03-10T04:02:39.543+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2025-03-10T04:02:39.553+0000] {taskinstance.py:2890} INFO - Executing <Task(SQLExecuteQueryOperator): delete_row> on 2025-03-08 16:05:00+00:00
+[2025-03-10T04:02:39.556+0000] {standard_task_runner.py:72} INFO - Started process 146 to run task
+[2025-03-10T04:02:39.560+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'postgress', 'delete_row', 'scheduled__2025-03-08T16:05:00+00:00', '--job-id', '11530', '--raw', '--subdir', 'DAGS_FOLDER/postgres_task.py', '--cfg-path', '/tmp/tmp6fh76gv1']
+[2025-03-10T04:02:39.562+0000] {standard_task_runner.py:105} INFO - Job 11530: Subtask delete_row
+[2025-03-10T04:02:39.604+0000] {task_command.py:467} INFO - Running <TaskInstance: postgress.delete_row scheduled__2025-03-08T16:05:00+00:00 [running]> on host 600b7166b769
+[2025-03-10T04:02:39.673+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='admin' AIRFLOW_CTX_DAG_ID='postgress' AIRFLOW_CTX_TASK_ID='delete_row' AIRFLOW_CTX_EXECUTION_DATE='2025-03-08T16:05:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-03-08T16:05:00+00:00'
+[2025-03-10T04:02:39.674+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2025-03-10T04:02:39.685+0000] {sql.py:295} INFO - Executing: DELETE FROM test WHERE name='John Doe';
+[2025-03-10T04:02:39.692+0000] {base.py:84} INFO - Retrieving connection 'postgres_conn'
+[2025-03-10T04:02:39.742+0000] {base.py:84} INFO - Retrieving connection 'postgres_conn'
+[2025-03-10T04:02:39.748+0000] {sql.py:511} INFO - Running statement: DELETE FROM test WHERE name='John Doe';, parameters: None
+[2025-03-10T04:02:39.753+0000] {sql.py:520} INFO - Rows affected: 1
+[2025-03-10T04:02:39.757+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:470 DeprecationWarning: Import of fetch_all_handler from the '***.providers.common.sql.hooks' module is deprecated and will
+be removed in the future. Please import it from '***.providers.common.sql.hooks.handlers'.
+[2025-03-10T04:02:39.759+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:471 DeprecationWarning: Import of return_single_query_results from the '***.providers.common.sql.hooks' module is deprecated and will
+be removed in the future. Please import it from '***.providers.common.sql.hooks.handlers'.
+[2025-03-10T04:02:39.761+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:486 DeprecationWarning: Import of return_single_query_results from the '***.providers.common.sql.hooks' module is deprecated and will
+be removed in the future. Please import it from '***.providers.common.sql.hooks.handlers'.
+[2025-03-10T04:02:39.762+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/operators/sql.py:311 DeprecationWarning: Import of return_single_query_results from the '***.providers.common.sql.hooks' module is deprecated and will
+be removed in the future. Please import it from '***.providers.common.sql.hooks.handlers'.
+[2025-03-10T04:02:39.770+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-03-10T04:02:39.770+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=postgress, task_id=delete_row, run_id=scheduled__2025-03-08T16:05:00+00:00, execution_date=20250308T160500, start_date=20250310T040239, end_date=20250310T040239
+[2025-03-10T04:02:39.820+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-03-10T04:02:39.851+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-03-10T04:02:39.854+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
